@@ -7,7 +7,7 @@ public class Cviko11_Uloha03
 {
     public static void main(String[] args) throws FileNotFoundException
     {
-        int[] test = new int[]{68,67,98,67,387,397,63,698,988,397,322,340,570,878};
+        int[] test = {68,67,98,67,387,397,63,698,988,397,322,340,570,878};
         int[] output = evenValues(test);
         System.out.println(Arrays.toString(output));
     }
