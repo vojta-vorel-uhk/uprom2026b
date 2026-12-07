@@ -4,6 +4,8 @@ public class Cviko11_UlohaT3
 {
     public static void main(String[] args)
     {
+        int[] px = {1000,200,1000,2000,1000,3000};
+        System.out.println(pocetVelkychObrazku(px));
     }
 
     // TODO:
@@ -15,7 +17,13 @@ public class Cviko11_UlohaT3
     //
     public static int pocetVelkychObrazku(int[] px)
     {
-        return 0;
+        int count=0;
+        for (int i=0; i<px.length; i+=2){
+            if(px[i] * px[i+1] > 1_000_000){
+                count++;
+            }
+        }
+        return count;
     }
 
 }
